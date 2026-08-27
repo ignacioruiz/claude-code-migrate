@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Tool artifacts (created at runtime in $HOME, but ignore locally just in case)
+.claude-migrate-*/
+AGENTS.md
+
+# Editors
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,20 @@
+# Claude Code Migration Tool — Python dependencies
+#
+# PACKAGE SYNC RULE: the package names below must stay in sync with
+# REQUIRED_PACKAGES in claude_migrate.py (the bootstrap installs that list
+# into ~/.claude-migrate-venv; this file carries the pinned version ranges
+# for reproducible dev/CI installs). If you add/remove a package here,
+# update REQUIRED_PACKAGES in the same change.
+# Enforced by tests/test_deps_sync.py — run it before committing.
+#
+# These are installed automatically into an isolated venv at
+# ~/.claude-migrate-venv on first launch. You do NOT need to install them
+# into your system Python. They are listed here for reproducibility, CI,
+# and manual/development installs.
+#
+# Manual install (optional, for development):
+#   python3 -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+
+PySide6>=6.6,<7.0        # GUI framework (Qt 6 bindings for Python)
+paramiko>=3.0,<6.0       # SSH/SFTP client for password-authenticated transfers
